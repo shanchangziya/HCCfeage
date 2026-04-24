@@ -1,0 +1,10 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+.Rapp.history
+rsconnect/
+.DS_Store
+Thumbs.db
+*.log
